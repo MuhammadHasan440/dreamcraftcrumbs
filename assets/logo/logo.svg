@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="dwGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#45208F" />
+      <stop offset="55%" stop-color="#8126CF" />
+      <stop offset="100%" stop-color="#F5A6D5" />
+    </linearGradient>
+    <linearGradient id="dwSpark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9F2" />
+      <stop offset="100%" stop-color="#F5A6D5" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#dwGrad)" />
+  <circle cx="32" cy="32" r="27" stroke="#E8D9FF" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 3" />
+  <!-- Crescent Moon -->
+  <path d="M36.5 16.5C28.8 16.5 22.5 22.8 22.5 30.5C22.5 38.2 28.8 44.5 36.5 44.5C39.2 44.5 41.8 43.7 43.9 42.3C41.8 45.6 38.1 47.8 33.9 47.8C26.9 47.8 21.2 42.1 21.2 35.1C21.2 28.1 26.9 22.4 33.9 22.4C35.3 22.4 36.7 22.6 37.9 23.1C37.4 20.7 37 18.5 36.5 16.5Z" fill="#FFF9F2" />
+  <!-- Sparkle Stars -->
+  <path d="M44 20L45.4 23.6L49 25L45.4 26.4L44 30L42.6 26.4L39 25L42.6 23.6L44 20Z" fill="url(#dwSpark)" />
+  <circle cx="48" cy="34" r="1.8" fill="#F5A6D5" />
+  <circle cx="24" cy="19" r="1.4" fill="#E8D9FF" />
+</svg>
